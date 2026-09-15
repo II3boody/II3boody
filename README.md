@@ -12,11 +12,11 @@
 
 I'm **Abdelrahman Khalid**, a Front-End Developer focused on building modern, responsive, and user-friendly web interfaces.
 
-I started my development journey with HTML, CSS, and JavaScript and have been expanding my skills with React.js to build more structured and interactive web applications.
+I started my development journey with HTML, CSS, and JavaScript and have been expanding my skills with React.js, TypeScript, and Tailwind CSS to build more structured and interactive web applications.
 
 I enjoy turning ideas and designs into functional interfaces while focusing on clean code, responsive design, and a good user experience.
 
-* Currently focused on **React.js**
+* Currently focused on **React.js, TypeScript, and Tailwind CSS**
 * Building practical projects to strengthen my Front-End skills
 * Portfolio: [ii3boody.github.io/portfolio](https://ii3boody.github.io/portfolio/)
 * Email: **[abdelrahmankhalidakm@gmail.com](mailto:abdelrahmankhalidakm@gmail.com)**
@@ -31,8 +31,10 @@ My current focus includes:
 
 * React Components
 * React Router
+* TypeScript with React
 * State Management
 * Reusable UI Components
+* Tailwind CSS
 * Responsive Web Design
 * Building real-world Front-End projects
 
@@ -43,7 +45,7 @@ My long-term goal is to grow into a **Full-Stack Developer** by expanding my ski
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,react,bootstrap,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,tailwind,bootstrap,git,github,vscode" />
 </p>
 
 ---
@@ -63,6 +65,14 @@ A responsive e-commerce frontend built with React.js, featuring product browsing
 A hackathon project where I worked as a **Front-End Team Leader**, contributing to the development of the user interface and frontend functionality.
 
 [Repository](https://github.com/II3boody/QuickGen)
+
+### TaskFlow
+
+A responsive task management dashboard built with React, TypeScript, Tailwind CSS, and React Router.
+
+The project includes task creation, completion, deletion, local storage persistence, shared state between pages, and dynamic dashboard statistics.
+
+**Technologies:** React, TypeScript, Tailwind CSS, React Router, Vite
 
 ---
 
