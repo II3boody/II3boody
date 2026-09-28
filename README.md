@@ -104,8 +104,8 @@ The project includes task creation, completion, deletion, local storage persiste
   <a href="https://instagram.com/07pvp_">
     <img src="https://img.shields.io/badge/Instagram-FFFFFF?style=for-the-badge&logo=instagram&logoColor=0E7FC0"/>
   </a>
-  <a href="https://www.leetcode.com/ii3boody">
-    <img src="https://img.shields.io/badge/LeetCode-FFFFFF?style=for-the-badge&logo=leetcode&logoColor=0E7FC0"/>
+  <a href="https://codeforces.com/profile/7PvP">
+    <img src="https://img.shields.io/badge/Codeforces-FFFFFF?style=for-the-badge&logo=codeforces&logoColor=0E7FC0"/>
   </a>
 </p>
 
