@@ -1,112 +1,161 @@
-![Header](https://capsule-render.vercel.app/api?type=waving\&color=0:0E7FC0,100:0E7FC0\&height=200\&section=header\&text=Abdelrahman%20Khalid\&fontSize=40\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Abdelrahman+Khalid;Front-End+Developer;React.js+Developer;Building+Modern+Web+Interfaces" alt="Typing SVG" />
-  </a>
-</p>
+
+\<p align="center">
+&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+&#x20;   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=750&lines=Hi%2C+I](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&pause=1000\&color=FFFFFF\&center=true\&vCenter=true\&width=750\&lines=Hi%2C+I)'m+Abdelrahman+Khalid;Next.js+Developer;React+%26+TypeScript+Developer;Building+Modern+Web+Applications;Aspiring+Full-Stack+Developer" alt="Typing SVG" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Next.js-Developer-000000?style=for-the-badge&logo=nextdotjs&logoColor=white](https://img.shields.io/badge/Next.js-Developer-000000?style=for-the-badge\&logo=nextdotjs\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/React-Developer-000000?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/React-Developer-000000?style=for-the-badge\&logo=react\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Developer-000000?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Developer-000000?style=for-the-badge\&logo=typescript\&logoColor=white)" />
+\</p>
 
 ---
 
 ## About Me
 
-I'm **Abdelrahman Khalid**, a Front-End Developer focused on building modern, responsive, and user-friendly web interfaces.
+Hey! I'm **Abdelrahman Khalid**, a Web Developer focused on building modern, responsive, and scalable web applications.
 
-I started my development journey with HTML, CSS, and JavaScript and have been expanding my skills with React.js, TypeScript, and Tailwind CSS to build more structured and interactive web applications.
+I work primarily with **Next.js, React.js, and TypeScript**, transforming ideas into functional web experiences with clean code, reusable components, and attention to detail.
 
-I enjoy turning ideas and designs into functional interfaces while focusing on clean code, responsive design, and a good user experience.
+I enjoy working on real-world projects, solving development challenges, and continuously improving my technical skills.
 
-* Currently focused on **React.js, TypeScript, and Tailwind CSS**
-* Building practical projects to strengthen my Front-End skills
-* Portfolio: [ii3boody.github.io/portfolio](https://ii3boody.github.io/portfolio/)
-* Email: **[abdelrahmankhalidakm@gmail.com](mailto:abdelrahmankhalidakm@gmail.com)**
+- Currently working with **Next.js, React.js & TypeScript**.
+- Building full-featured web applications and practical projects.
+- Exploring modern frontend architecture and development practices.
+- Expanding my knowledge toward **Backend Development**.
+- Long-term goal: Becoming a **Full-Stack Developer**.
+
+**Portfolio:** [Visit My Portfolio](https://ii3boody.github.io/portfolio/)
+
+**Email:** [abdelrahmankhalidakm@gmail.com](mailto\:abdelrahmankhalidakm@gmail.com)
 
 ---
 
 ## Current Focus
 
-I'm currently continuing my **React.js learning journey** and applying what I learn through practical projects.
+My current development journey is focused on building a strong foundation in modern web development.
 
-My current focus includes:
+- Next.js App Router
+- React.js & TypeScript
+- Server and Client Components
+- API Integration & Data Fetching
+- Authentication & Authorization
+- State Management
+- Responsive Web Design
+- SCSS & Tailwind CSS
+- Internationalization (i18n)
+- Building Real-World Applications
 
-* React Components
-* React Router
-* TypeScript with React
-* State Management
-* Reusable UI Components
-* Tailwind CSS
-* Responsive Web Design
-* Building real-world Front-End projects
+I'm also planning to explore **Angular and Vue.js** as part of my continuous learning journey.
 
-My long-term goal is to grow into a **Full-Stack Developer** by expanding my skills into Backend development.
+My next major step is expanding into Backend Development to become a Full-Stack Developer.
 
 ---
 
 ## Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,tailwind,bootstrap,git,github,vscode" />
-</p>
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,sass,tailwind,bootstrap](https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,sass,tailwind,bootstrap)" />
+\</p>
+
+### Tools & Technologies
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,npm,postman,figma](https://skillicons.dev/icons?i=git,github,vscode,npm,postman,figma)" />
+\</p>
 
 ---
 
 ## Featured Projects
 
-### Mini-Store
+### 1. MOODS Restaurant
 
-A responsive e-commerce frontend built with React.js, featuring product browsing, product details, shopping cart functionality, and client-side routing.
+A modern restaurant website built with Next.js, featuring a complete customer experience and an administrative dashboard.
 
-**Technologies:** React.js, React Router, Bootstrap
+**Key Features:**
 
-[Live Demo](https://ii3boody.github.io/Mini-Store/) · [Repository](https://github.com/II3boody/Mini-Store)
+- Responsive and modern UI.
+- Arabic & English language support.
+- Light & Dark themes.
+- Dynamic menu and product browsing.
+- Shopping cart and online ordering.
+- User authentication.
+- Admin dashboard.
+- API integration.
 
-### QuickGen
-
-A hackathon project where I worked as a **Front-End Team Leader**, contributing to the development of the user interface and frontend functionality.
-
-[Repository](https://github.com/II3boody/QuickGen)
-
-### TaskFlow
-
-A responsive task management dashboard built with React, TypeScript, Tailwind CSS, and React Router.
-
-The project includes task creation, completion, deletion, local storage persistence, shared state between pages, and dynamic dashboard statistics.
-
-**Technologies:** React, TypeScript, Tailwind CSS, React Router, Vite
+**Technologies:** Next.js, React, TypeScript, SCSS, Tailwind CSS, Next-Intl, Axios.
 
 ---
 
-## GitHub Stats
+### 2. TaskFlow
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ii3boody&show_icons=true&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&bg_color=0E7FC0&hide_border=true" height="165"/>
-</p>
+A responsive task management dashboard built to practice modern React development and TypeScript.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ii3boody&layout=compact&title_color=FFFFFF&text_color=FFFFFF&bg_color=0E7FC0&hide_border=true" height="165"/>
-</p>
+**Key Features:**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ii3boody&label=Profile%20Views&color=0E7FC0&style=flat" />
-</p>
+- Task creation and management.
+- Complete and delete tasks.
+- Local Storage persistence.
+- Shared state between pages.
+- Dynamic dashboard statistics.
+
+**Technologies:** React, TypeScript, Tailwind CSS, React Router, Vite.
+
+[Live Demo](https://ii3boody.github.io/Task-Flow/) · [Repository](https://github.com/II3boody/Task-Flow)
+
+---
+
+### 3. Mini-Store
+
+A responsive e-commerce frontend built with React.js.
+
+**Key Features:**
+
+- Product browsing.
+- Product details.
+- Shopping cart functionality.
+- Client-side routing.
+- Responsive layouts.
+
+**Technologies:** React.js, React Router, Bootstrap.
+
+[Live Demo](https://ii3boody.github.io/Mini-Store/) · [Repository](https://github.com/II3boody/Mini-Store)
+
+---
+
+### 4. QuickGen
+
+A hackathon project where I contributed as a **Front-End Team Leader**, helping coordinate frontend development and build the user interface.
+
+[Repository](https://github.com/II3boody/QuickGen)
+
+---
+
+## GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=II3boody&show_icons=true&theme=transparent&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&bg_color=000000&hide_border=true](https://github-readme-stats.vercel.app/api?username=II3boody\&show_icons=true\&theme=transparent\&title_color=FFFFFF\&icon_color=FFFFFF\&text_color=FFFFFF\&bg_color=000000\&hide_border=true)" height="165" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=II3boody&layout=compact&theme=transparent&title_color=FFFFFF&text_color=FFFFFF&bg_color=000000&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=II3boody\&layout=compact\&theme=transparent\&title_color=FFFFFF\&text_color=FFFFFF\&bg_color=000000\&hide_border=true)" height="165" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=II3boody&theme=dark&background=000000&hide_border=true&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF](https://github-readme-streak-stats.herokuapp.com/?user=II3boody\&theme=dark\&background=000000\&hide_border=true\&ring=FFFFFF\&fire=FFFFFF\&currStreakLabel=FFFFFF)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=II3boody&label=PROFILE+VIEWS&color=000000&style=for-the-badge](https://komarev.com/ghpvc/?username=II3boody\&label=PROFILE+VIEWS\&color=000000\&style=for-the-badge)" />
+\</p>
 
 ---
 
 ## Connect With Me
 
-<p align="center">
-  <a href="https://github.com/ii3boody">
-    <img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=0E7FC0"/>
-  </a>
-  <a href="https://www.linkedin.com/in/akm-7pvp/">
-    <img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=0E7FC0"/>
-  </a>
-  <a href="https://instagram.com/07pvp_">
-    <img src="https://img.shields.io/badge/Instagram-FFFFFF?style=for-the-badge&logo=instagram&logoColor=0E7FC0"/>
-  </a>
-  <a href="https://codeforces.com/profile/7PvP">
-    <img src="https://img.shields.io/badge/Codeforces-FFFFFF?style=for-the-badge&logo=codeforces&logoColor=0E7FC0"/>
-  </a>
-</p>
+\<p align="center">   \<a href="[https://github.com/II3boody](https://github.com/II3boody)">     \<img src="[https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000](https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge\&logo=github\&logoColor=000000)" />   \</a>   \<a href="[https://www.linkedin.com/in/akm-7pvp/](https://www.linkedin.com/in/akm-7pvp/)">     \<img src="[https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000](https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge\&logo=linkedin\&logoColor=000000)" />   \</a>   \<a href="[https://instagram.com/07pvp\_](https://instagram.com/07pvp_)">     \<img src="[https://img.shields.io/badge/Instagram-FFFFFF?style=for-the-badge&logo=instagram&logoColor=000000](https://img.shields.io/badge/Instagram-FFFFFF?style=for-the-badge\&logo=instagram\&logoColor=000000)" />   \</a>   \<a href="[https://codeforces.com/profile/7PvP](https://codeforces.com/profile/7PvP)">     \<img src="[https://img.shields.io/badge/Codeforces-FFFFFF?style=for-the-badge&logo=codeforces&logoColor=000000](https://img.shields.io/badge/Codeforces-FFFFFF?style=for-the-badge\&logo=codeforces\&logoColor=000000)" />   \</a> \</p>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0E7FC0,100:0E7FC0\&height=120\&section=footer)
+\<p align="center">   \<b>Building. Learning. Improving. One project at a time.\</b> \</p>
+
